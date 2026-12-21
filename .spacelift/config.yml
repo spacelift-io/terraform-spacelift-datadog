@@ -1,5 +1,5 @@
 version: 1
-module_version: 0.2.6
+module_version: 0.2.7
 
 tests:
   - name: Default test

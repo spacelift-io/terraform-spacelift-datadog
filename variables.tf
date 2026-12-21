@@ -16,18 +16,21 @@ variable "dd_site" {
         "datadoghq.eu",
         "us3.datadoghq.com",
         "us5.datadoghq.com",
+        "ap1.datadoghq.com",
+        "ap2.datadoghq.com",
+        "ddog-gov.com",
       ],
       var.dd_site,
     )
 
-    error_message = "Invalid Datadog site. Valid values are datadoghq.com, datadoghq.eu, us3.datadoghq.com, us5.datadoghq.com."
+    error_message = "Invalid Datadog site. Valid values are datadoghq.com, datadoghq.eu, us3.datadoghq.com, us5.datadoghq.com, ap1.datadoghq.com, ap2.datadoghq.com, ddog-gov.com (US1-FED / GovCloud)."
   }
 }
 
 variable "integration_name" {
-  type = string
+  type        = string
   description = "Name of the integration to create."
-  default = "Datadog metrics"
+  default     = "Datadog metrics"
 }
 
 variable "space_id" {
@@ -49,7 +52,7 @@ variable "extra_dynamic_tags" {
 }
 
 variable "exclude_tags" {
-  type = set(string)
+  type        = set(string)
   description = "Tags to exclude from the common tags"
-  default = []
+  default     = []
 }

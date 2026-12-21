@@ -28,3 +28,12 @@ module "datadog-metrics" {
 
   exclude_tags = ["run_note", "run_url"]
 }
+
+module "datadog-metrics-gov" {
+  source = "../../"
+
+  dd_api_key       = "fake-key"
+  dd_site          = "ddog-gov.com"
+  integration_name = "Datadog metrics gov, run ${var.spacelift_run_id}"
+  space_id         = "public-modules-01GVNH2CJKSKHRSMDPBMQ3WZT9"
+}
