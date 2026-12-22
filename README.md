@@ -16,6 +16,21 @@ module "spacelift_datadog" {
 }
 ```
 
+### Datadog for Government (US1-FED)
+
+```hcl
+module "spacelift_datadog" {
+  source = "spacelift-io/datadog/spacelift"
+
+  dd_api_key = var.dd_api_key
+  dd_site    = "ddog-gov.com"
+}
+```
+
+## Supported sites
+
+`datadoghq.com` (default), `datadoghq.eu`, `us3.datadoghq.com`, `us5.datadoghq.com`, `ap1.datadoghq.com`, `ap2.datadoghq.com`, `ddog-gov.com`, `us2.ddog-gov.com`, `uk1.datadoghq.com`.
+
 This data allows you to generate dashboards like this one:
 
 ![Example dashboard screenshot](https://docs.spacelift.io/assets/screenshots/datadog-screenshot.png)
